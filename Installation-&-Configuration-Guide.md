@@ -94,7 +94,7 @@ The PAM module can be configured for services like `sudo` or `ssh`. Update the r
 
 Add the following line near the top of configuration file:  
 ```plaintext
-auth required pam_geopam.so
+auth required geopam.so
 ```
 > [!NOTE]
 >It's important to note that the QR code will not be displayed during SSH authentication if KbdInteractiveAuthentication hansn't been set to yes in the /etc/ssh/ssdh_config file
@@ -108,7 +108,7 @@ KbdInteractiveAuthentication yes
 
 Add the following line near the top of configuration file:  
 ```plaintext
-auth required pam_geopam.so
+auth required geopam.so
 ```
 
 ---
