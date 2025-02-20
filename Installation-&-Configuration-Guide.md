@@ -23,6 +23,8 @@ It consists of two parts, a PAM module (geopam) and a Mobile App (GeoGuardian).
    geopam_1.0_ubuntu_22.04_amd64.deb
    ```
 
+   [Download Releases](https://github.com/telic-labs/Geo-Guardian/releases)
+
 2. **Install the Package**  
    Use `dpkg` to install the GeoPAM `.deb` file:  
    ```bash
