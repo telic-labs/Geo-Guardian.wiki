@@ -5,7 +5,5 @@ GeoGuardian is a geolocation aware PAM module for Linux. Locate your users, even
 </div>
 
 > [!NOTE]
->GeoGuardian is currently in a closed beta, if you would like to join the programme scan the QR code below.
-<div align="center">
-<img src="https://github.com/telic-labs/Geo-Guardian/blob/main/qr-code.jpg">
-</div>
+>GeoGuardian is currently in beta, if you would like try it out email us to get an API key at developer@telic.co.za.
+>Check out the [Wiki](https://github.com/telic-labs/Geo-Guardian/wiki/Installation-&-Configuration-Guide) for installation instructions.
