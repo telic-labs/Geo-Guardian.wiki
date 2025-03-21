@@ -57,6 +57,9 @@ It consists of two parts, a PAM module (geopam) and a Mobile App (GeoGuardian).
 
 ## Configuring Access Control
 
+> [!NOTE]
+>We recommend first time users, to configure the module with sudo, in a reporting mode. The PAM config in optional mode.
+
 1. **Choose Module Behavior**  
    Configure the behavior of geopam in `/etc/geopam/geopam.conf`.  
    - **`optional`**: Optionally records the location but does not enforce access control.  
